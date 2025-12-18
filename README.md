@@ -1,4 +1,12 @@
 # Okunec2271_database_project
+
+<img width="1051" height="806" alt="image" src="https://github.com/user-attachments/assets/c45b78e8-fc31-403c-a30b-c87ee876d910" />
+
+
+
+
+
+
 -- Table: okunec.audit_log
 
 -- DROP TABLE IF EXISTS okunec.audit_log;
